@@ -1,0 +1,13 @@
+BTCO weeks=188 dep=51  ETH sess=439 dep=57  SOL sess=439 dep=78
+note: BTC weekly vs ETH/SOL 3d cadence differ; rotation tested at session level below instead.
+
+notional annualised (deployed periods only):
+  BTC: +9.6% (util 27%)
+  ETH: +0.9% (util 13%)
+  SOL: +3.2% (util 18%)
+
+rotation util ~50% (>=1 calm), best coin ann 9.6%:
+  lev=3x: +14%/yr balance (vs BTC-only 29%)
+  lev=5x: +24%/yr balance (vs BTC-only 48%)
+
+done in 78s

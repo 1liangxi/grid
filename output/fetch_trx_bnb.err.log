@@ -1,0 +1,8 @@
+  retry 0: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=25)
+  retry 1: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v1/klines?symbol=TRXUSDT&interval=1m&startTime=1601215440001&endTime=1786708634924&limit=1000 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))
+  retry 0: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=25)
+  retry 1: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v1/klines?symbol=TRXUSDT&interval=1m&startTime=1656175440001&endTime=1786708634924&limit=1000 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))
+  retry 0: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=25)
+  retry 1: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=25)
+  retry 0: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=25)
+  retry 1: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v1/klines?symbol=TRXUSDT&interval=1m&startTime=1732255440001&endTime=1786708634924&limit=1000 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))

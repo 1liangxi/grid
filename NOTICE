@@ -1,0 +1,38 @@
+Third-Party Notices
+===================
+
+This repository includes the following third-party software:
+
+Apache ECharts
+- Vendored file: analysis/frontend/vendor/echarts.min.js
+- Upstream project: https://echarts.apache.org/
+- License: Apache License, Version 2.0
+
+Multi-Venue Neutral Grid Fleet ("grid-fleet")
+- Vendored directory: repo_grid_fleet/grid-fleet-main/
+- Upstream project: https://github.com/beibei030/grid-fleet
+- License: MIT License, Copyright (c) 2026 beibei030
+- License text: repo_grid_fleet/grid-fleet-main/LICENSE
+- Upstream origin note: repo_grid_fleet/grid-fleet-main/docs/OPEN_SOURCE.md
+- Upstream commit: 7e7668b2271d8cd4807c047e590c06c1110d64a3 (2026-06-26,
+  "Remove runtime screenshot preview section")
+
+  This is a vendored third-party snapshot, not part of this repository's own
+  source. It is not tracked as a git submodule. Its contents are not authority
+  for this repository's strategy, execution, or research state.
+
+  The commit above was established on 2026-09-13 by hashing every vendored file
+  as a Git blob and comparing against the upstream API: all **129 of 129** files
+  match that commit exactly, with no file present upstream and absent here. It is
+  *not* the `v1.0.0` release tag (commit `50e1a786`), from which 26 of the files
+  differ; the two screenshot PNGs under `docs/assets/` that `v1.0.0` carries were
+  removed by the pinned commit. The comparison is reproducible with
+  `.local-evidence/cleanup-analysis/pin_vendored_snapshot.py` (read-only; needs
+  network access).
+
+The vendored distributions retain their upstream license and attribution
+notices. Any additional third-party notices embedded in those vendored
+distributions remain applicable to the corresponding bundled code.
+
+This NOTICE documents third-party material only. It does not grant, select, or
+state a license for the remainder of this repository.

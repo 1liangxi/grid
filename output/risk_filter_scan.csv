@@ -1,0 +1,10 @@
+config,sessions_run,skipped,stopped,total_net,avg_per_run_pct,avg_per_30w_pct,win_rate_pct,worst_pct,max_dd_pct
+base (no filter),30,0,0,580.1,0.193,0.193,80.0,-1.52,2.13
+stop 1% beyond range,30,0,3,472.1,0.157,0.157,76.7,-1.01,1.37
+stop 2% beyond range,30,0,1,622.4,0.207,0.207,80.0,-1.09,1.46
+skip if prior week > +5%,27,3,0,606.6,0.225,0.202,85.2,-1.52,2.13
+skip if prior week > +7%,29,1,0,618.6,0.213,0.206,82.8,-1.52,2.13
+skip if prior week < -8%,28,2,0,255.5,0.091,0.085,78.6,-1.52,2.13
+skip both > +5% / < -8%,25,5,0,282.0,0.113,0.094,84.0,-1.52,2.13
+skip up 7% + stop 2%,29,1,1,661.0,0.228,0.22,82.8,-1.09,1.46
+skip up 5% + stop 2%,27,3,1,648.9,0.24,0.216,85.2,-1.09,1.46

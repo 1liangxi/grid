@@ -1,0 +1,82 @@
+{
+  "mode": "legacy_live_replay_summary",
+  "start": "2026-01-01T00:00:00+00:00",
+  "end": "2026-08-16T00:00:00+00:00",
+  "event_count": 38961,
+  "grid_starts": 19475,
+  "grid_stops": 19474,
+  "trend_starts": 6,
+  "trend_stops": 6,
+  "errors": 0,
+  "performance": {
+    "initial_equity": 400.0,
+    "final_equity": 465.3557,
+    "return_pct": 16.3389,
+    "max_drawdown_pct": -11.5958,
+    "realized_pnl": 95.6194,
+    "unrealized_pnl": -5.6714,
+    "fees": 15.6495,
+    "funding": 8.9429,
+    "turnover": 73919.0287,
+    "fills": 616
+  },
+  "attribution": {
+    "by_strategy": {
+      "BTC_grid": {
+        "legs": 8,
+        "contribution_usd": 72.1736,
+        "return_on_initial_pct": 18.0434,
+        "stop_count": 7,
+        "early_stop_count": 0,
+        "exit_reasons": {
+          "disaster_stop": 7,
+          "report_window_end_open": 1
+        }
+      },
+      "SOL_grid": {
+        "legs": 19467,
+        "contribution_usd": -15.3077,
+        "return_on_initial_pct": -3.8269,
+        "stop_count": 0,
+        "early_stop_count": 19467,
+        "exit_reasons": {
+          "early_stop": 19467
+        }
+      },
+      "BTC_trend": {
+        "legs": 4,
+        "contribution_usd": 8.0501,
+        "return_on_initial_pct": 2.0125,
+        "stop_count": 0,
+        "early_stop_count": 0,
+        "exit_reasons": {
+          "trend_exit": 4
+        }
+      },
+      "ETH_trend": {
+        "legs": 1,
+        "contribution_usd": -0.9237,
+        "return_on_initial_pct": -0.2309,
+        "stop_count": 0,
+        "early_stop_count": 0,
+        "exit_reasons": {
+          "grid_signal_priority": 1
+        }
+      },
+      "SOL_trend": {
+        "legs": 1,
+        "contribution_usd": 1.3633,
+        "return_on_initial_pct": 0.3408,
+        "stop_count": 0,
+        "early_stop_count": 0,
+        "exit_reasons": {
+          "trend_exit": 1
+        }
+      }
+    },
+    "attributed_usd": 65.3557,
+    "account_change_usd": 65.3557,
+    "reconciliation_error_usd": -0.0000298
+  },
+  "full_report_local_only": "output/legacy_live_engine_replay_report.json"
+}

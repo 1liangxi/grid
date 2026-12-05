@@ -1,0 +1,26 @@
+building BTCUSDT dataset ...
+  adding funding features to BTCUSDT ...
+building ETHUSDT dataset ...
+  adding funding features to ETHUSDT ...
+building SOLUSDT dataset ...
+  adding funding features to SOLUSDT ...
+
+=== BTCUSDT: funding-feature experiment ===
+  [A price only] train-sel: -1.89% (76 deploys, P(calm|deploy)=38.0%) | thr0.5=-1.89% thr0.6=-3.09% thr0.7=-6.07%
+  [B price+funding] train-sel: -12.54% (81 deploys, P(calm|deploy)=38.4%) | thr0.5=-12.54% thr0.6=-13.24% thr0.7=-5.08%
+  [C funding only] train-sel: -3.67% (81 deploys, P(calm|deploy)=34.0%) | thr0.5=-3.67% thr0.6=+0.64% thr0.7=+4.20%
+  [B2 price+funding+extra] train-sel: -10.42% (60 deploys, P(calm|deploy)=45.7%) | thr0.5=-10.42% thr0.6=-5.79% thr0.7=-9.21%
+
+=== ETHUSDT: funding-feature experiment ===
+  [A price only] train-sel: -21.68% (46 deploys, P(calm|deploy)=28.9%) | thr0.5=-21.68% thr0.6=-16.70% thr0.7=-4.55%
+  [B price+funding] train-sel: -23.80% (39 deploys, P(calm|deploy)=30.7%) | thr0.5=-23.80% thr0.6=-9.04% thr0.7=-5.66%
+  [C funding only] train-sel: -10.27% (64 deploys, P(calm|deploy)=37.4%) | thr0.5=-10.27% thr0.6=-8.99% thr0.7=-6.00%
+  [B2 price+funding+extra] train-sel: -21.28% (32 deploys, P(calm|deploy)=39.9%) | thr0.5=-21.28% thr0.6=-6.93% thr0.7=-2.78%
+
+=== SOLUSDT: funding-feature experiment ===
+  [A price only] train-sel: -22.50% (80 deploys, P(calm|deploy)=46.0%) | thr0.5=-22.50% thr0.6=-4.83% thr0.7=-3.68%
+  [B price+funding] train-sel: +12.14% (78 deploys, P(calm|deploy)=48.6%) | thr0.5=+7.40% thr0.6=+16.28% thr0.7=+6.62%
+  [C funding only] train-sel: -14.33% (55 deploys, P(calm|deploy)=37.3%) | thr0.5=-14.33% thr0.6=-2.09% thr0.7=-5.91%
+  [B2 price+funding+extra] train-sel: -24.87% (81 deploys, P(calm|deploy)=44.0%) | thr0.5=-24.87% thr0.6=+2.63% thr0.7=-7.69%
+
+done in 175s

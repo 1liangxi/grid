@@ -1,0 +1,45 @@
+
+# 敏感/大文件
+**/.env*
+!weekend_grid_bot/.env.example
+*.bak
+*_deploy.zip
+live_trading_update*.zip
+live_config.json
+weekend_grid_bot/.env
+data/
+# Repository-local worktrees/evidence must remain ignored in every clone, not
+# only through one machine's .git/info/exclude.
+.worktrees/
+.local-evidence/
+output/logs/
+output/*.log
+output/*.err
+output/live_state.json
+output/dry_run_state.json
+output/analysis_market_cache.db*
+output/*.lock
+output/tests_bg_*.log
+output/tests_bg_*.err
+output/tests_bg_*.exitcode
+output/tests_bg_*.done
+output/*-bg-*.log
+output/replay_*.log
+output/replay_*.err
+# Runtime replay snapshots and the live pending-write journal are generated state,
+# not reviewable/canonical evidence. Canonical replay evidence belongs under artifacts/replay/.
+output/replay_run_*.json
+output/pending_grid_writes.json
+output/legacy_live_engine_replay_report.json
+# Future generated replay/model/cache outputs. Canonical evidence remains under artifacts/replay/.
+output/live_models/
+output/dataset_cache/
+output/tmp-scripts/
+output/walkforward_allocator_artifacts/
+output/live_engine_replay_report__*.json
+output/shadow_allocator_report.json
+output/walkforward_allocator_summary.json
+.pytest-tmp-*/
+*.pyc
+__pycache__/
+.venv/

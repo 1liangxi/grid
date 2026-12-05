@@ -1,0 +1,915 @@
+{
+  "mode": "fast_historical_replay",
+  "start": "2026-01-01T00:00:00+00:00",
+  "end": "2026-08-16T00:00:00+00:00",
+  "event_count": 53,
+  "grid_starts": 15,
+  "grid_stops": 14,
+  "trend_starts": 3,
+  "trend_stops": 3,
+  "errors": 0,
+  "risk_budget": {
+    "events": 18,
+    "grid_events": 15,
+    "trend_events": 3,
+    "capped": 0
+  },
+  "performance": {
+    "initial_equity": 400.0,
+    "final_equity": 444.9778,
+    "return_pct": 11.2444,
+    "max_drawdown_pct": -13.5217,
+    "realized_pnl": 60.6876,
+    "unrealized_pnl": 0.0,
+    "fees": 8.935,
+    "funding": 6.7748,
+    "turnover": 74892.9279,
+    "fills": 604
+  },
+  "attribution": {
+    "by_strategy": {
+      "ETH_trend": {
+        "legs": 2,
+        "contribution_usd": 15.3275,
+        "return_on_initial_pct": 3.8319,
+        "stop_count": 0,
+        "early_stop_count": 0,
+        "exit_reasons": {
+          "grid_signal_priority": 2
+        }
+      },
+      "BTC_grid": {
+        "legs": 10,
+        "contribution_usd": 24.9854,
+        "return_on_initial_pct": 6.2463,
+        "stop_count": 2,
+        "early_stop_count": 0,
+        "exit_reasons": {
+          "session_end": 8,
+          "disaster_stop": 2
+        }
+      },
+      "ETH_grid": {
+        "legs": 5,
+        "contribution_usd": -6.3037,
+        "return_on_initial_pct": -1.5759,
+        "stop_count": 0,
+        "early_stop_count": 2,
+        "exit_reasons": {
+          "session_end": 2,
+          "early_stop": 2,
+          "report_window_end_open": 1
+        }
+      },
+      "BTC_trend": {
+        "legs": 1,
+        "contribution_usd": 10.9686,
+        "return_on_initial_pct": 2.7421,
+        "stop_count": 0,
+        "early_stop_count": 0,
+        "exit_reasons": {
+          "trend_exit": 1
+        }
+      }
+    },
+    "legs": [
+      {
+        "strategy": "ETH_trend",
+        "coin": "ETH",
+        "kind": "trend",
+        "side": "short",
+        "start": "2026-01-21T00:05:00+00:00",
+        "equity_before": 400.0,
+        "end": "2026-02-22T16:00:00+00:00",
+        "reason": "grid_signal_priority",
+        "contribution_usd": 15.482581693817963,
+        "return_on_initial_pct": 3.8706454234544907
+      },
+      {
+        "strategy": "BTC_grid",
+        "coin": "BTC",
+        "kind": "grid",
+        "start": "2026-02-22T16:00:00+00:00",
+        "equity_before": 415.48258169381796,
+        "end": "2026-03-01T16:00:00+00:00",
+        "reason": "session_end",
+        "contribution_usd": 23.053714914751367,
+        "return_on_initial_pct": 5.763428728687842
+      },
+      {
+        "strategy": "BTC_grid",
+        "coin": "BTC",
+        "kind": "grid",
+        "start": "2026-03-22T16:00:00+00:00",
+        "equity_before": 438.53629660856933,
+        "end": "2026-03-29T16:00:00+00:00",
+        "reason": "session_end",
+        "contribution_usd": 0.45859081701757987,
+        "return_on_initial_pct": 0.11464770425439497
+      },
+      {
+        "strategy": "BTC_grid",
+        "coin": "BTC",
+        "kind": "grid",
+        "start": "2026-03-29T16:00:00+00:00",
+        "equity_before": 438.9948874255869,
+        "end": "2026-04-05T16:00:00+00:00",
+        "reason": "session_end",
+        "contribution_usd": 19.992562716116254,
+        "return_on_initial_pct": 4.9981406790290634
+      },
+      {
+        "strategy": "BTC_grid",
+        "coin": "BTC",
+        "kind": "grid",
+        "start": "2026-04-12T16:00:00+00:00",
+        "equity_before": 458.98745014170316,
+        "end": "2026-04-17T13:24:00+00:00",
+        "reason": "disaster_stop",
+        "contribution_usd": -26.006854854674316,
+        "return_on_initial_pct": -6.501713713668579
+      },
+      {
+        "strategy": "ETH_grid",
+        "coin": "ETH",
+        "kind": "grid",
+        "start": "2026-05-12T16:00:00+00:00",
+        "equity_before": 432.98059528702885,
+        "end": "2026-05-15T16:00:00+00:00",
+        "reason": "session_end",
+        "contribution_usd": 9.065720093901461,
+        "return_on_initial_pct": 2.2664300234753654
+      },
+      {
+        "strategy": "ETH_grid",
+        "coin": "ETH",
+        "kind": "grid",
+        "start": "2026-05-15T16:00:00+00:00",
+        "equity_before": 442.0463153809303,
+        "end": "2026-05-18T00:00:00+00:00",
+        "reason": "early_stop",
+        "contribution_usd": -7.509236293330105,
+        "return_on_initial_pct": -1.8773090733325262
+      },
+      {
+        "strategy": "ETH_trend",
+        "coin": "ETH",
+        "kind": "trend",
+        "side": "short",
+        "start": "2026-05-18T00:00:00+00:00",
+        "equity_before": 434.5370790876002,
+        "end": "2026-05-21T16:00:00+00:00",
+        "reason": "grid_signal_priority",
+        "contribution_usd": -0.15505364674953626,
+        "return_on_initial_pct": -0.038763411687384064
+      },
+      {
+        "strategy": "ETH_grid",
+        "coin": "ETH",
+        "kind": "grid",
+        "start": "2026-05-21T16:00:00+00:00",
+        "equity_before": 434.38202544085067,
+        "end": "2026-05-23T01:00:00+00:00",
+        "reason": "early_stop",
+        "contribution_usd": -9.64275722132271,
+        "return_on_initial_pct": -2.4106893053306777
+      },
+      {
+        "strategy": "BTC_trend",
+        "coin": "BTC",
+        "kind": "trend",
+        "side": "short",
+        "start": "2026-05-23T01:00:00+00:00",
+        "equity_before": 424.73926821952796,
+        "end": "2026-06-14T00:05:00+00:00",
+        "reason": "trend_exit",
+        "contribution_usd": 10.96855389035943,
+        "return_on_initial_pct": 2.7421384725898577
+      },
+      {
+        "strategy": "BTC_grid",
+        "coin": "BTC",
+        "kind": "grid",
+        "start": "2026-06-14T16:00:00+00:00",
+        "equity_before": 435.7078221098874,
+        "end": "2026-06-21T16:00:00+00:00",
+        "reason": "session_end",
+        "contribution_usd": 13.139448503881965,
+        "return_on_initial_pct": 3.2848621259704913
+      },
+      {
+        "strategy": "BTC_grid",
+        "coin": "BTC",
+        "kind": "grid",
+        "start": "2026-06-21T16:00:00+00:00",
+        "equity_before": 448.84727061376935,
+        "end": "2026-06-24T17:48:00+00:00",
+        "reason": "disaster_stop",
+        "contribution_usd": -35.08395260419735,
+        "return_on_initial_pct": -8.770988151049337
+      },
+      {
+        "strategy": "BTC_grid",
+        "coin": "BTC",
+        "kind": "grid",
+        "start": "2026-07-12T16:00:00+00:00",
+        "equity_before": 413.763318009572,
+        "end": "2026-07-19T16:00:00+00:00",
+        "reason": "session_end",
+        "contribution_usd": 15.31378030453277,
+        "return_on_initial_pct": 3.8284450761331925
+      },
+      {
+        "strategy": "BTC_grid",
+        "coin": "BTC",
+        "kind": "grid",
+        "start": "2026-07-19T16:00:00+00:00",
+        "equity_before": 429.0770983141048,
+        "end": "2026-07-26T16:00:00+00:00",
+        "reason": "session_end",
+        "contribution_usd": 10.25910844218987,
+        "return_on_initial_pct": 2.5647771105474675
+      },
+      {
+        "strategy": "BTC_grid",
+        "coin": "BTC",
+        "kind": "grid",
+        "start": "2026-07-26T16:00:00+00:00",
+        "equity_before": 439.33620675629464,
+        "end": "2026-08-02T16:00:00+00:00",
+        "reason": "session_end",
+        "contribution_usd": 9.29150333240699,
+        "return_on_initial_pct": 2.3228758331017474
+      },
+      {
+        "strategy": "BTC_grid",
+        "coin": "BTC",
+        "kind": "grid",
+        "start": "2026-08-02T16:00:00+00:00",
+        "equity_before": 448.62771008870163,
+        "end": "2026-08-09T16:00:00+00:00",
+        "reason": "session_end",
+        "contribution_usd": -5.432503291217131,
+        "return_on_initial_pct": -1.3581258228042827
+      },
+      {
+        "strategy": "ETH_grid",
+        "coin": "ETH",
+        "kind": "grid",
+        "start": "2026-08-10T16:00:00+00:00",
+        "equity_before": 443.1952067974845,
+        "end": "2026-08-13T16:00:00+00:00",
+        "reason": "session_end",
+        "contribution_usd": 1.7825587475792304,
+        "return_on_initial_pct": 0.44563968689480765
+      },
+      {
+        "strategy": "ETH_grid",
+        "coin": "ETH",
+        "kind": "grid",
+        "start": "2026-08-13T16:00:00+00:00",
+        "equity_before": 444.97776554506373,
+        "end": "2026-08-16T00:00:00+00:00",
+        "reason": "report_window_end_open",
+        "open": true,
+        "contribution_usd": 0.0,
+        "return_on_initial_pct": 0.0
+      }
+    ],
+    "attributed_usd": 44.9778,
+    "account_change_usd": 44.9778,
+    "reconciliation_error_usd": -3.445e-05
+  },
+  "events": [
+    {
+      "time": "2026-01-21T00:05:00+00:00",
+      "type": "trend_risk_budget",
+      "coin": "ETH",
+      "side": "short",
+      "requested_qty": 0.0159979275,
+      "allowed_qty": 0.0159979275,
+      "requested_notional": 47.140453,
+      "allowed_notional": 47.140453,
+      "requested_risk_usd": 4.0,
+      "allowed_risk_usd": 4.0,
+      "effective_leverage": 0.117851,
+      "stop_distance": 250.0323870343,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-01-21T00:05:00+00:00",
+      "type": "trend_start",
+      "coin": "ETH",
+      "signal": {
+        "signal": "short",
+        "exit_long": true,
+        "exit_short": false,
+        "entry_donchian": 3403.77,
+        "entry_donchian_long": 3403.77,
+        "entry_donchian_short": 2957.59,
+        "exit_donchian_long": 3165.0,
+        "exit_donchian_short": 3383.07,
+        "atr": 125.01619351713248
+      }
+    },
+    {
+      "time": "2026-02-22T16:00:00+00:00",
+      "type": "trend_stop",
+      "coin": "ETH",
+      "reason": "grid_signal_priority",
+      "contribution_usd": 15.482581693817963
+    },
+    {
+      "time": "2026-02-22T16:00:00+00:00",
+      "type": "grid_risk_budget",
+      "coin": "BTC",
+      "requested_notional": 1200.0,
+      "allowed_notional": 1200.0,
+      "effective_leverage": 2.888208,
+      "estimated_stress_loss_usd": 59.122771,
+      "estimated_stress_loss_pct": 0.142299,
+      "inventory_fraction": 0.6,
+      "adverse_move_pct": 0.082115,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-02-22T16:00:00+00:00",
+      "type": "grid_start",
+      "coin": "BTC",
+      "signal": {
+        "deploy": true,
+        "rng72": 0.0417,
+        "pw_er": 0.2186,
+        "width": 0.04172634012169686,
+        "scheduled_utc": "2026-02-22T16:00:00+00:00"
+      }
+    },
+    {
+      "time": "2026-03-01T16:00:00+00:00",
+      "type": "grid_stop",
+      "coin": "BTC",
+      "reason": "session_end",
+      "contribution_usd": 23.053714914751367
+    },
+    {
+      "time": "2026-03-22T16:00:00+00:00",
+      "type": "grid_risk_budget",
+      "coin": "BTC",
+      "requested_notional": 1200.0,
+      "allowed_notional": 1200.0,
+      "effective_leverage": 2.736376,
+      "estimated_stress_loss_usd": 61.567178,
+      "estimated_stress_loss_pct": 0.140392,
+      "inventory_fraction": 0.6,
+      "adverse_move_pct": 0.08551,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-03-22T16:00:00+00:00",
+      "type": "grid_start",
+      "coin": "BTC",
+      "signal": {
+        "deploy": true,
+        "rng72": 0.0481,
+        "pw_er": 0.2643,
+        "width": 0.04813201792053752,
+        "scheduled_utc": "2026-03-22T16:00:00+00:00"
+      }
+    },
+    {
+      "time": "2026-03-29T16:00:00+00:00",
+      "type": "grid_stop",
+      "coin": "BTC",
+      "reason": "session_end",
+      "contribution_usd": 0.45859081701757987
+    },
+    {
+      "time": "2026-03-29T16:00:00+00:00",
+      "type": "grid_risk_budget",
+      "coin": "BTC",
+      "requested_notional": 1200.0,
+      "allowed_notional": 1200.0,
+      "effective_leverage": 2.733517,
+      "estimated_stress_loss_usd": 65.955984,
+      "estimated_stress_loss_pct": 0.150243,
+      "inventory_fraction": 0.6,
+      "adverse_move_pct": 0.091606,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-03-29T16:00:00+00:00",
+      "type": "grid_start",
+      "coin": "BTC",
+      "signal": {
+        "deploy": true,
+        "rng72": 0.0596,
+        "pw_er": 0.2692,
+        "width": 0.059633082706767,
+        "scheduled_utc": "2026-03-29T16:00:00+00:00"
+      }
+    },
+    {
+      "time": "2026-04-05T16:00:00+00:00",
+      "type": "grid_stop",
+      "coin": "BTC",
+      "reason": "session_end",
+      "contribution_usd": 19.992562716116254
+    },
+    {
+      "time": "2026-04-12T16:00:00+00:00",
+      "type": "grid_risk_budget",
+      "coin": "BTC",
+      "requested_notional": 1200.0,
+      "allowed_notional": 1200.0,
+      "effective_leverage": 2.614451,
+      "estimated_stress_loss_usd": 60.470938,
+      "estimated_stress_loss_pct": 0.131749,
+      "inventory_fraction": 0.6,
+      "adverse_move_pct": 0.083987,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-04-12T16:00:00+00:00",
+      "type": "grid_start",
+      "coin": "BTC",
+      "signal": {
+        "deploy": true,
+        "rng72": 0.0453,
+        "pw_er": 0.3236,
+        "width": 0.045259271595146144,
+        "scheduled_utc": "2026-04-12T16:00:00+00:00"
+      }
+    },
+    {
+      "time": "2026-04-17T13:24:00+00:00",
+      "type": "grid_stop",
+      "coin": "BTC",
+      "reason": "disaster_stop",
+      "contribution_usd": -26.006854854674316
+    },
+    {
+      "time": "2026-05-12T16:00:00+00:00",
+      "type": "grid_risk_budget",
+      "coin": "ETH",
+      "requested_notional": 1200.0,
+      "allowed_notional": 1200.0,
+      "effective_leverage": 2.771487,
+      "estimated_stress_loss_usd": 64.577972,
+      "estimated_stress_loss_pct": 0.149147,
+      "inventory_fraction": 0.6,
+      "adverse_move_pct": 0.089692,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-05-12T16:00:00+00:00",
+      "type": "grid_start",
+      "coin": "ETH",
+      "signal": {
+        "deploy": true,
+        "n_cross": 5.0,
+        "ch_slope": -0.0066,
+        "n_cross_q": 0.7788,
+        "ch_slope_q": 0.3077,
+        "pos10": 0.034,
+        "rng72": 0.05602193816621713,
+        "width": 0.05602193816621713,
+        "range_compatible": true,
+        "scheduled_utc": "2026-05-12T16:00:00+00:00"
+      }
+    },
+    {
+      "time": "2026-05-15T16:00:00+00:00",
+      "type": "grid_stop",
+      "coin": "ETH",
+      "reason": "session_end",
+      "contribution_usd": 9.065720093901461
+    },
+    {
+      "time": "2026-05-15T16:00:00+00:00",
+      "type": "grid_risk_budget",
+      "coin": "ETH",
+      "requested_notional": 1200.0,
+      "allowed_notional": 1200.0,
+      "effective_leverage": 2.714648,
+      "estimated_stress_loss_usd": 63.659878,
+      "estimated_stress_loss_pct": 0.144012,
+      "inventory_fraction": 0.6,
+      "adverse_move_pct": 0.088416,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-05-15T16:00:00+00:00",
+      "type": "grid_start",
+      "coin": "ETH",
+      "signal": {
+        "deploy": true,
+        "n_cross": 6.0,
+        "ch_slope": -0.0116,
+        "n_cross_q": 0.8654,
+        "ch_slope_q": 0.2692,
+        "pos10": 0.0838,
+        "rng72": 0.053616033052643744,
+        "width": 0.053616033052643744,
+        "range_compatible": true,
+        "scheduled_utc": "2026-05-15T16:00:00+00:00"
+      }
+    },
+    {
+      "time": "2026-05-18T00:00:00+00:00",
+      "type": "grid_stop",
+      "coin": "ETH",
+      "reason": "early_stop",
+      "contribution_usd": -7.509236293330105
+    },
+    {
+      "time": "2026-05-18T00:00:00+00:00",
+      "type": "trend_risk_budget",
+      "coin": "ETH",
+      "side": "short",
+      "requested_qty": 0.0272386969,
+      "allowed_qty": 0.0272386969,
+      "requested_notional": 58.045663,
+      "allowed_notional": 58.045663,
+      "requested_risk_usd": 4.345371,
+      "allowed_risk_usd": 4.345371,
+      "effective_leverage": 0.13358,
+      "stop_distance": 159.529319715,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-05-18T00:00:00+00:00",
+      "type": "trend_start",
+      "coin": "ETH",
+      "signal": {
+        "signal": "short",
+        "exit_long": true,
+        "exit_short": false,
+        "entry_donchian": 2422.52,
+        "entry_donchian_long": 2422.52,
+        "entry_donchian_short": 2203.55,
+        "exit_donchian_long": 2203.55,
+        "exit_donchian_short": 2373.91,
+        "atr": 79.76465985749935
+      }
+    },
+    {
+      "time": "2026-05-21T16:00:00+00:00",
+      "type": "trend_stop",
+      "coin": "ETH",
+      "reason": "grid_signal_priority",
+      "contribution_usd": -0.15505364674953626
+    },
+    {
+      "time": "2026-05-21T16:00:00+00:00",
+      "type": "grid_risk_budget",
+      "coin": "ETH",
+      "requested_notional": 1200.0,
+      "allowed_notional": 1200.0,
+      "effective_leverage": 2.762545,
+      "estimated_stress_loss_usd": 58.013681,
+      "estimated_stress_loss_pct": 0.133555,
+      "inventory_fraction": 0.6,
+      "adverse_move_pct": 0.080575,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-05-21T16:00:00+00:00",
+      "type": "grid_start",
+      "coin": "ETH",
+      "signal": {
+        "deploy": true,
+        "n_cross": 9.0,
+        "ch_slope": -0.0087,
+        "n_cross_q": 0.9615,
+        "ch_slope_q": 0.2885,
+        "pos10": 0.2151,
+        "rng72": 0.038819919488781815,
+        "width": 0.038819919488781815,
+        "range_compatible": true,
+        "scheduled_utc": "2026-05-21T16:00:00+00:00"
+      }
+    },
+    {
+      "time": "2026-05-23T01:00:00+00:00",
+      "type": "grid_stop",
+      "coin": "ETH",
+      "reason": "early_stop",
+      "contribution_usd": -9.64275722132271
+    },
+    {
+      "time": "2026-05-23T01:00:00+00:00",
+      "type": "trend_risk_budget",
+      "coin": "BTC",
+      "side": "short",
+      "requested_qty": 0.001051383,
+      "allowed_qty": 0.001051383,
+      "requested_notional": 79.224486,
+      "allowed_notional": 79.224486,
+      "requested_risk_usd": 4.247393,
+      "allowed_risk_usd": 4.247393,
+      "effective_leverage": 0.186525,
+      "stop_distance": 4039.8148259897,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-05-23T01:00:00+00:00",
+      "type": "trend_start",
+      "coin": "BTC",
+      "signal": {
+        "signal": "short",
+        "exit_long": true,
+        "exit_short": false,
+        "entry_donchian": 82828.7,
+        "entry_donchian_long": 82828.7,
+        "entry_donchian_short": 76014.2,
+        "exit_donchian_long": 76014.2,
+        "exit_donchian_short": 78564.3,
+        "atr": 2019.9074129948388
+      }
+    },
+    {
+      "time": "2026-06-14T00:05:00+00:00",
+      "type": "trend_stop",
+      "coin": "BTC",
+      "reason": "trend_exit",
+      "contribution_usd": 10.96855389035943
+    },
+    {
+      "time": "2026-06-14T16:00:00+00:00",
+      "type": "grid_risk_budget",
+      "coin": "BTC",
+      "requested_notional": 1200.0,
+      "allowed_notional": 1200.0,
+      "effective_leverage": 2.754139,
+      "estimated_stress_loss_usd": 57.648221,
+      "estimated_stress_loss_pct": 0.132309,
+      "inventory_fraction": 0.6,
+      "adverse_move_pct": 0.080067,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-06-14T16:00:00+00:00",
+      "type": "grid_start",
+      "coin": "BTC",
+      "signal": {
+        "deploy": true,
+        "rng72": 0.0379,
+        "pw_er": 0.2481,
+        "width": 0.03786221466609996,
+        "scheduled_utc": "2026-06-14T16:00:00+00:00"
+      }
+    },
+    {
+      "time": "2026-06-21T16:00:00+00:00",
+      "type": "grid_stop",
+      "coin": "BTC",
+      "reason": "session_end",
+      "contribution_usd": 13.139448503881965
+    },
+    {
+      "time": "2026-06-21T16:00:00+00:00",
+      "type": "grid_risk_budget",
+      "coin": "BTC",
+      "requested_notional": 1200.0,
+      "allowed_notional": 1200.0,
+      "effective_leverage": 2.673515,
+      "estimated_stress_loss_usd": 57.054036,
+      "estimated_stress_loss_pct": 0.127112,
+      "inventory_fraction": 0.6,
+      "adverse_move_pct": 0.079242,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-06-21T16:00:00+00:00",
+      "type": "grid_start",
+      "coin": "BTC",
+      "signal": {
+        "deploy": true,
+        "rng72": 0.0363,
+        "pw_er": 0.0205,
+        "width": 0.03630512630003291,
+        "scheduled_utc": "2026-06-21T16:00:00+00:00"
+      }
+    },
+    {
+      "time": "2026-06-24T17:48:00+00:00",
+      "type": "grid_stop",
+      "coin": "BTC",
+      "reason": "disaster_stop",
+      "contribution_usd": -35.08395260419735
+    },
+    {
+      "time": "2026-07-12T16:00:00+00:00",
+      "type": "grid_risk_budget",
+      "coin": "BTC",
+      "requested_notional": 1200.0,
+      "allowed_notional": 1200.0,
+      "effective_leverage": 2.900209,
+      "estimated_stress_loss_usd": 56.017973,
+      "estimated_stress_loss_pct": 0.135387,
+      "inventory_fraction": 0.6,
+      "adverse_move_pct": 0.077803,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-07-12T16:00:00+00:00",
+      "type": "grid_start",
+      "coin": "BTC",
+      "signal": {
+        "deploy": true,
+        "rng72": 0.0336,
+        "pw_er": 0.2434,
+        "width": 0.0335900757444673,
+        "scheduled_utc": "2026-07-12T16:00:00+00:00"
+      }
+    },
+    {
+      "time": "2026-07-19T16:00:00+00:00",
+      "type": "grid_stop",
+      "coin": "BTC",
+      "reason": "session_end",
+      "contribution_usd": 15.31378030453277
+    },
+    {
+      "time": "2026-07-19T16:00:00+00:00",
+      "type": "grid_risk_budget",
+      "coin": "BTC",
+      "requested_notional": 1200.0,
+      "allowed_notional": 1200.0,
+      "effective_leverage": 2.7967,
+      "estimated_stress_loss_usd": 57.647487,
+      "estimated_stress_loss_pct": 0.134352,
+      "inventory_fraction": 0.6,
+      "adverse_move_pct": 0.080066,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-07-19T16:00:00+00:00",
+      "type": "grid_start",
+      "coin": "BTC",
+      "signal": {
+        "deploy": true,
+        "rng72": 0.0379,
+        "pw_er": 0.0533,
+        "width": 0.03786029015325701,
+        "scheduled_utc": "2026-07-19T16:00:00+00:00"
+      }
+    },
+    {
+      "time": "2026-07-26T16:00:00+00:00",
+      "type": "grid_stop",
+      "coin": "BTC",
+      "reason": "session_end",
+      "contribution_usd": 10.25910844218987
+    },
+    {
+      "time": "2026-07-26T16:00:00+00:00",
+      "type": "grid_risk_budget",
+      "coin": "BTC",
+      "requested_notional": 1200.0,
+      "allowed_notional": 1200.0,
+      "effective_leverage": 2.731393,
+      "estimated_stress_loss_usd": 55.661881,
+      "estimated_stress_loss_pct": 0.126695,
+      "inventory_fraction": 0.6,
+      "adverse_move_pct": 0.077308,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-07-26T16:00:00+00:00",
+      "type": "grid_start",
+      "coin": "BTC",
+      "signal": {
+        "deploy": true,
+        "rng72": 0.0327,
+        "pw_er": 0.0352,
+        "width": 0.03265692005388238,
+        "scheduled_utc": "2026-07-26T16:00:00+00:00"
+      }
+    },
+    {
+      "time": "2026-08-02T16:00:00+00:00",
+      "type": "grid_stop",
+      "coin": "BTC",
+      "reason": "session_end",
+      "contribution_usd": 9.29150333240699
+    },
+    {
+      "time": "2026-08-02T16:00:00+00:00",
+      "type": "grid_risk_budget",
+      "coin": "BTC",
+      "requested_notional": 1200.0,
+      "allowed_notional": 1200.0,
+      "effective_leverage": 2.674824,
+      "estimated_stress_loss_usd": 62.330935,
+      "estimated_stress_loss_pct": 0.138937,
+      "inventory_fraction": 0.6,
+      "adverse_move_pct": 0.086571,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-08-02T16:00:00+00:00",
+      "type": "grid_start",
+      "coin": "BTC",
+      "signal": {
+        "deploy": true,
+        "rng72": 0.0501,
+        "pw_er": 0.4116,
+        "width": 0.05013347790797951,
+        "scheduled_utc": "2026-08-02T16:00:00+00:00"
+      }
+    },
+    {
+      "time": "2026-08-09T16:00:00+00:00",
+      "type": "grid_stop",
+      "coin": "BTC",
+      "reason": "session_end",
+      "contribution_usd": -5.432503291217131
+    },
+    {
+      "time": "2026-08-10T16:00:00+00:00",
+      "type": "grid_risk_budget",
+      "coin": "ETH",
+      "requested_notional": 1200.0,
+      "allowed_notional": 1200.0,
+      "effective_leverage": 2.707611,
+      "estimated_stress_loss_usd": 56.934272,
+      "estimated_stress_loss_pct": 0.128463,
+      "inventory_fraction": 0.6,
+      "adverse_move_pct": 0.079075,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-08-10T16:00:00+00:00",
+      "type": "grid_start",
+      "coin": "ETH",
+      "signal": {
+        "deploy": true,
+        "n_cross": 11.0,
+        "ch_slope": -0.0076,
+        "n_cross_q": 0.9423,
+        "ch_slope_q": 0.2692,
+        "pos10": 0.4527,
+        "rng72": 0.035991279364182484,
+        "width": 0.035991279364182484,
+        "range_compatible": true,
+        "scheduled_utc": "2026-08-10T16:00:00+00:00"
+      }
+    },
+    {
+      "time": "2026-08-13T16:00:00+00:00",
+      "type": "grid_stop",
+      "coin": "ETH",
+      "reason": "session_end",
+      "contribution_usd": 1.7825587475792304
+    },
+    {
+      "time": "2026-08-13T16:00:00+00:00",
+      "type": "grid_risk_budget",
+      "coin": "ETH",
+      "requested_notional": 1200.0,
+      "allowed_notional": 1200.0,
+      "effective_leverage": 2.696764,
+      "estimated_stress_loss_usd": 57.973067,
+      "estimated_stress_loss_pct": 0.130283,
+      "inventory_fraction": 0.6,
+      "adverse_move_pct": 0.080518,
+      "capped": false,
+      "cap_reason": null
+    },
+    {
+      "time": "2026-08-13T16:00:00+00:00",
+      "type": "grid_start",
+      "coin": "ETH",
+      "signal": {
+        "deploy": true,
+        "n_cross": 8.0,
+        "ch_slope": -0.0034,
+        "n_cross_q": 0.8846,
+        "ch_slope_q": 0.3462,
+        "pos10": 0.3318,
+        "rng72": 0.03871348825823892,
+        "width": 0.03871348825823892,
+        "range_compatible": true,
+        "scheduled_utc": "2026-08-13T16:00:00+00:00"
+      }
+    }
+  ]
+}

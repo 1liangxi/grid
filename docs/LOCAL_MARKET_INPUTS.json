@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "logical_path": "data/market.db",
+  "noncanonical_snapshots": [
+    {
+      "snapshot_id": "local-market-observed-20260910",
+      "classification": "PROTECT_LOCAL",
+      "canonical": false,
+      "sha256": "b3622420cef2798a2f3313b69f777cdf46066c1742d785e07c31d91927ecfd89",
+      "size_bytes": 2583236608,
+      "observed_on": "2026-09-10",
+      "observed_repo_sha": "9feb6af34d0cd7717b0ee1423bd295491ca128cf",
+      "registration_basis": "Explicit user approval to preserve and register this distinct noncanonical input without changing runtime behavior or the frozen baseline.",
+      "source_provenance": "The origin of changes since the frozen snapshot is not established. This registration identifies observed bytes; it does not establish data equivalence, quality, or historical OOS.",
+      "frozen_metadata_reference": "artifacts/replay/canonical-2026-08-29/data-metadata.json",
+      "observed_replay_tables": [
+        {"name": "binance_futures_klines", "row_count": 225690, "min_timestamp": 1577840400000, "max_timestamp": 1787439600000, "row_count_delta_from_frozen": 145},
+        {"name": "candles", "row_count": 17148324, "min_timestamp": 1502928000000, "max_timestamp": 1787537100000, "row_count_delta_from_frozen": 0},
+        {"name": "dvol", "row_count": 3822, "min_timestamp": 1622505600000, "max_timestamp": 1787529600000, "row_count_delta_from_frozen": 0},
+        {"name": "funding", "row_count": 21151, "min_timestamp": 1577836800000, "max_timestamp": 1787529600001, "row_count_delta_from_frozen": 0}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+  retry 0: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=25)
+  retry 1: ('Connection aborted.', ConnectionAbortedError(10053, '你的主机中的软件中止了一个已建立的连接。', None, 10053, None))
+  retry 0: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out.
+  retry 1: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v1/klines?symbol=BNBUSDT&interval=1m&startTime=1666881600001&endTime=1786709663181&limit=1000 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))
+  retry 0: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=25)
+  retry 1: ('Connection aborted.', ConnectionAbortedError(10053, '你的主机中的软件中止了一个已建立的连接。', None, 10053, None))

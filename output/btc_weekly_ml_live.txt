@@ -1,0 +1,8 @@
+loading BTC weekly table ...
+weeks: 344, profit rate: 57% (39s)
+
+=== BTC weekly ML (walk-forward blind 2023-2026) ===
+  ML target=profit: blind= -24.21% n=61 prec=52% years={2023: -6.28, 2024: -17.01, 2025: -1.15, 2026: -1.42}
+  rule B0       : blind= +39.06% n=75 years={2023: 4.58, 2024: 16.96, 2025: 7.36, 2026: 5.9}
+
+done in 43s

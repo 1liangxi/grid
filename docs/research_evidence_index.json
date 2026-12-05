@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.1",
+  "authority": "docs/CURRENT_AUTHORITY.md",
+  "current_handoff": "docs/RESEARCH_HANDOFF_20260906.md",
+  "status_fields": {
+    "location_status": "Where the indexed artifact or identity can be resolved from the repository record.",
+    "historical_reproducibility": "What the historical evidence itself supports about reconstruction/reproduction.",
+    "current_execution_status": "Whether this static index claims the artifact can be executed on the current machine. Runtime readiness is never inferred from artifact presence alone."
+  },
+  "entries": [
+    {
+      "id": "accepted-historical-replay-2026-08-16",
+      "kind": "replay_report",
+      "evidence_label": "B_PARTIALLY_RECONSTRUCTABLE",
+      "artifact_path": "artifacts/replay/accepted-2026-08-16/report.json",
+      "manifest_path": "artifacts/replay/accepted-2026-08-16/manifest.json",
+      "sha256": "19c5a034445e362e674db970689277df403e0f66d0377137afdc780ff8885276",
+      "location_status": "repository",
+      "historical_reproducibility": "B_PARTIALLY_RECONSTRUCTABLE",
+      "current_execution_status": "not_claimed",
+      "blocker": "historical generation inputs are incomplete as recorded in the adjacent manifest",
+      "source_document": "docs/CURRENT_STRATEGY_SPEC.md"
+    },
+    {
+      "id": "level-a-canonical-replay-2026-08-29",
+      "kind": "replay_report",
+      "artifact_path": "artifacts/replay/canonical-2026-08-29/report.json",
+      "manifest_path": "artifacts/replay/canonical-2026-08-29/manifest.json",
+      "sha256": "b8f75e64c477e6aebc6bddd4a8f1dd9e2b4c46647cccb9d6a528d3540173f925",
+      "location_status": "repository",
+      "historical_reproducibility": "LEVEL_A_CANONICAL",
+      "current_execution_status": "runtime_verification_required",
+      "blocker": "static repository evidence does not by itself prove that the current machine has the recorded runtime, dependencies, data, models, and external inputs available",
+      "source_document": "docs/CURRENT_STRATEGY_SPEC.md"
+    },
+    {
+      "id": "integrated-development-baseline-2023-2026",
+      "kind": "integrated_report",
+      "evidence_label": "DEVELOPMENT_REUSE",
+      "artifact_path": null,
+      "manifest_path": null,
+      "sha256": "f91a26867ff53724af5a2f50cf44c84c3c5ed18234398a90c0d0c38a307f01bb",
+      "execution_identity_sha256": "f3ed212b9c020d15cd39ad773102418ce7ecc375824e7db1ecabf80d30b9d129",
+      "location_status": "external_location_not_recorded_in_repository",
+      "historical_reproducibility": "not_established_from_index",
+      "current_execution_status": "blocked_location_unresolved",
+      "blocker": "authoritative report and manifest location are not stated in the authoritative repository handoff",
+      "source_document": "docs/RESEARCH_HANDOFF_20260906.md"
+    },
+    {
+      "id": "canonical-recovered-ETHUSDT",
+      "kind": "recovered_dataset",
+      "artifact_path": "<LOCAL_WORKSPACE>\\<LOCAL_PROJECT>-experiment-runs\\integrated-portfolio-risk-attribution-v1\\dataset-cache\\ETHUSDT.pkl",
+      "sha256": "63a51a638cc16bb1dcd124cad1c3fa58f9d1fee8a4f79c1ae4b6cd8900288644",
+      "location_status": "external_local",
+      "historical_reproducibility": "not_applicable_input_identity",
+      "current_execution_status": "requires_external_artifact_and_identity_verification",
+      "blocker": "external local artifact must be supplied and SHA-256 verified on the executing machine",
+      "source_document": "docs/RESEARCH_HANDOFF_20260906.md"
+    },
+    {
+      "id": "CURRENT_BASELINE_MARKET_REGIME_ATTRIBUTION_V1",
+      "kind": "research_protocol_identity",
+      "artifact_path": null,
+      "sha256": "e4ac8180a514d30734f03bb9ef519a349ca236e176d851b9feea15e8801f05bc",
+      "location_status": "identity_only",
+      "historical_reproducibility": "not_applicable_protocol_identity",
+      "current_execution_status": "blocked_location_unresolved",
+      "blocker": "protocol artifact location is not stated in the authoritative handoff",
+      "source_document": "docs/RESEARCH_HANDOFF_20260906.md"
+    },
+    {
+      "id": "CURRENT_BASELINE_PROSPECTIVE_REGIME_EVIDENCE_PROTOCOL_V1",
+      "kind": "prospective_protocol_identity",
+      "frozen_at": "2026-09-06T01:46:36Z",
+      "artifact_path": null,
+      "sha256": "3192904251f538c8d51fac56b4f19f8e925486f3aae7715ddce896bd188ecdd8",
+      "location_status": "identity_only",
+      "historical_reproducibility": "not_applicable_protocol_identity",
+      "current_execution_status": "blocked_location_unresolved",
+      "blocker": "protocol artifact location is not stated in the authoritative handoff",
+      "source_document": "docs/RESEARCH_HANDOFF_20260906.md"
+    }
+  ]
+}

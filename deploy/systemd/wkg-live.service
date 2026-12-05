@@ -1,0 +1,45 @@
+# Trading process. Install as /etc/systemd/system/wkg-live.service.
+#
+# Fill in the three placeholders before enabling: <REPO>, <PYTHON> and, if the
+# configuration is not `live_config.json` in the repository root, <CONFIG>.
+#
+#   sudo install -m 0644 deploy/systemd/wkg-live.service /etc/systemd/system/
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now wkg-live.service
+#
+# `--live` still requires `runtime.live_confirm = true` in the configuration, so
+# enabling this unit cannot start trading by itself.
+[Unit]
+Description=WKG live trading controller
+Documentation=file:<REPO>/docs/EXECUTION_SAFETY.md
+# The watchdog is deliberately NOT in an After=/Wants= relationship with this
+# unit in either direction: the trading process dying is exactly when the
+# watchdog must keep running. See wkg-watchdog.service.
+
+[Service]
+Type=simple
+User=<USER>
+WorkingDirectory=<REPO>
+ExecStart=<PYTHON> -m live_trading.run_live --live --loop --config <REPO>/live_config.json
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONIOENCODING=utf-8
+# SIGINT is the documented stop: the engine finishes the tick and releases its
+# instance lock. SIGTERM/SIGKILL leaves the lock file behind, which the next
+# start reclaims through the dead-PID path -- and the venue-side grid stop stays
+# standing either way, because it is an exchange order.
+KillSignal=SIGINT
+TimeoutStopSec=60
+# An unattended system must keep trying. The engine latches on its own when
+# something is genuinely wrong, so a restart loop is safe.
+Restart=always
+RestartSec=10
+StartLimitIntervalSec=0
+NoNewPrivileges=true
+PrivateTmp=true
+# stdout/stderr go to the journal. The application's own event log is the
+# bounded record (64 MiB x 6 rotations, docs/EXECUTION_SAFETY.md); keep the
+# journal bounded too:
+#   sudo journalctl --vacuum-size=200M   (or SystemMaxUse= in journald.conf)
+
+[Install]
+WantedBy=multi-user.target

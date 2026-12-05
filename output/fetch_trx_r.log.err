@@ -1,0 +1,4 @@
+  retry 0: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=25)
+  retry 1: ('Connection aborted.', ConnectionAbortedError(10053, '你的主机中的软件中止了一个已建立的连接。', None, 10053, None))
+  retry 0: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=25)
+  retry 1: ('Connection aborted.', ConnectionAbortedError(10053, '你的主机中的软件中止了一个已建立的连接。', None, 10053, None))

@@ -1,0 +1,36 @@
+# Out-of-process watchdog. Install as /etc/systemd/system/wkg-watchdog.service.
+#
+#   sudo install -m 0644 deploy/systemd/wkg-watchdog.service /etc/systemd/system/
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now wkg-watchdog.service
+#
+# Three properties this file is built around, each of which is easy to get wrong:
+#
+# 1. It is a SEPARATE unit. `PartOf=wkg-live.service` or `BindsTo=` would stop
+#    the watchdog exactly when it is needed -- when the trading process dies.
+# 2. `--live` is required for it to act at all, and it still needs
+#    `runtime.live_confirm = true`; without both it only reports.
+# 3. It holds its own instance lock (`output/watchdog.lock`), so two watchdogs
+#    cannot both decide over one account, while it remains free to run beside
+#    the engine.
+[Unit]
+Description=WKG account watchdog (out-of-process protection)
+Documentation=file:<REPO>/docs/EXECUTION_SAFETY.md
+
+[Service]
+Type=simple
+User=<USER>
+WorkingDirectory=<REPO>
+ExecStart=<PYTHON> -m live_trading.run_watchdog --live --loop --interval-seconds 30 --config <REPO>/live_config.json
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONIOENCODING=utf-8
+# A watchdog that gives up is not a watchdog. The ladder inside decides what is
+# safe to do; this unit only decides that it keeps running.
+Restart=always
+RestartSec=10
+StartLimitIntervalSec=0
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,5 @@
+scenario,total_net_pnl,fees_paid,funding_paid,avg_pnl_pct,win_rate_pct,worst_session_pnl_pct
+zero (no funding),603.2,120.2,0.0,0.201,83.3,-1.51
+baseline interest 0.00125%/h,580.1,120.2,23.2,0.193,80.0,-1.52
+mid premium 0.00375%/h,533.8,120.2,69.5,0.178,80.0,-1.54
+sustained premium 0.00625%/h,487.5,120.2,115.8,0.162,80.0,-1.57

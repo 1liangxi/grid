@@ -1,0 +1,400 @@
+{
+ "schema_version": "1.0",
+ "purpose": "Which documents may be used for current decisions.",
+ "authority_rule": "docs/CURRENT_AUTHORITY.md",
+ "maintained_by": "tools/build_document_status.py",
+ "covered_by_location": {
+  "docs/archive/": {
+   "status": "HISTORICAL_EVIDENCE",
+   "reason": "Retained evidence of a past audit, experiment or stage, kept in an archive directory. Never a current-state instruction by itself, which is what the path already tells a reader.",
+   "count": 39
+  },
+  "scripts/archive/": {
+   "status": "HISTORICAL_EVIDENCE",
+   "reason": "Archived research and diagnostic scripts. Off the current command surface by location.",
+   "count": 3
+  }
+ },
+ "statuses": {
+  "STATUS_INDEX": "Routing/index document. Identifies authority; does not itself define strategy, execution, or runtime semantics.",
+  "CURRENT_AUTHORITY": "Current authority for its stated scope, subject to the precedence order in docs/CURRENT_AUTHORITY.md.",
+  "CURRENT_SUPPORT": "Current supporting design or status material. Source code, tests, and scoped authority documents take precedence over it.",
+  "HISTORICAL_BASELINE": "A frozen repository/evidence snapshot. Its dates, counts, and workspace state describe a past tree, not the current one.",
+  "HISTORICAL_EVIDENCE": "Retained evidence of a past audit, experiment, decision, or implementation stage. Never a current-state instruction by itself.",
+  "SUPERSEDED_GUIDANCE": "Unsafe for current decisions despite current/final/plan wording. The `replacement` field names what to use instead.",
+  "DORMANT": "Describes code or a component that exists and still runs, but that nothing schedules or launches, so it is not part of the current running system. Neither current (do not treat it as live) nor superseded (do not delete it): its components may still be imported by running code. The `note` field says which.",
+  "UNVERIFIED_EXTERNAL_REFERENCE": "Vendor or third-party reference material describing another project. It is not authority for this repository regardless of how well its identity is established, because its subject is a different system. Whether its version and ownership have been pinned varies by source; check NOTICE rather than assuming either way.",
+  "UNCLASSIFIED": "Not yet classified. `--check` fails while any entry has this status. A human must assign a real status before the change can land."
+ },
+ "entries": [
+  {
+   "path": "AGENTS.md",
+   "status": "CURRENT_AUTHORITY"
+  },
+  {
+   "path": "NOTICE",
+   "status": "CURRENT_SUPPORT"
+  },
+  {
+   "path": "README.md",
+   "status": "STATUS_INDEX"
+  },
+  {
+   "path": "WEEKEND_GRID_REPORT.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "artifacts/research/archive/README.md",
+   "status": "STATUS_INDEX"
+  },
+  {
+   "path": "docs/AGENT_HANDOFF.md",
+   "status": "CURRENT_AUTHORITY"
+  },
+  {
+   "path": "docs/AI_OPERATING_CONTRACT.md",
+   "status": "CURRENT_AUTHORITY"
+  },
+  {
+   "path": "docs/BASELINE_MEASUREMENT_20260912.md",
+   "status": "CURRENT_SUPPORT"
+  },
+  {
+   "path": "docs/BRANCH_CENSUS_20260913.md",
+   "status": "CURRENT_SUPPORT"
+  },
+  {
+   "path": "docs/BREAKOUT_RESUME_FIRST_20260815.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/BTC_RANGE_GRID_STRATEGY.md",
+   "status": "SUPERSEDED_GUIDANCE",
+   "replacement": "docs/CURRENT_STRATEGY_SPEC.md"
+  },
+  {
+   "path": "docs/CANONICAL_BASELINE_NOT_REPRODUCIBLE.md",
+   "status": "CURRENT_SUPPORT"
+  },
+  {
+   "path": "docs/CANONICAL_DIVERGENCE_ATTRIBUTION_20260912.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/CANONICAL_EXPERIMENT_PROTOCOL.md",
+   "status": "CURRENT_AUTHORITY"
+  },
+  {
+   "path": "docs/CLEANUP_PASS_20260912.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/CURRENT_AUTHORITY.md",
+   "status": "CURRENT_AUTHORITY"
+  },
+  {
+   "path": "docs/CURRENT_STATE_INVENTORY.md",
+   "status": "CURRENT_SUPPORT"
+  },
+  {
+   "path": "docs/CURRENT_STRATEGY_SPEC.md",
+   "status": "CURRENT_AUTHORITY"
+  },
+  {
+   "path": "docs/DECISIONS.md",
+   "status": "CURRENT_AUTHORITY"
+  },
+  {
+   "path": "docs/DELETION_CANDIDATES_20260912.md",
+   "status": "CURRENT_SUPPORT"
+  },
+  {
+   "path": "docs/DOCUMENTATION_TRUTH_MAP.md",
+   "status": "CURRENT_AUTHORITY"
+  },
+  {
+   "path": "docs/EXECUTION_REPLAY_SPEC.md",
+   "status": "CURRENT_AUTHORITY"
+  },
+  {
+   "path": "docs/EXECUTION_SAFETY.md",
+   "status": "CURRENT_AUTHORITY"
+  },
+  {
+   "path": "docs/FINAL_STRATEGY_CONCLUSION.md",
+   "status": "SUPERSEDED_GUIDANCE",
+   "replacement": "docs/CURRENT_AUTHORITY.md"
+  },
+  {
+   "path": "docs/GLOSSARY.md",
+   "status": "CURRENT_SUPPORT"
+  },
+  {
+   "path": "docs/IDLE_TREND_BTC_20260815.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/IMPLEMENTATION_CHECKLIST.md",
+   "status": "CURRENT_SUPPORT"
+  },
+  {
+   "path": "docs/LIVE_DATA_FALLBACK_POLICY_20260816.md",
+   "status": "CURRENT_SUPPORT"
+  },
+  {
+   "path": "docs/LOCAL_ARTIFACT_STORAGE.md",
+   "status": "CURRENT_AUTHORITY"
+  },
+  {
+   "path": "docs/PHASE2D_BASELINE.md",
+   "status": "HISTORICAL_BASELINE"
+  },
+  {
+   "path": "docs/PROVENANCE_INVESTIGATIONS_20260912.md",
+   "status": "CURRENT_SUPPORT"
+  },
+  {
+   "path": "docs/README.md",
+   "status": "STATUS_INDEX"
+  },
+  {
+   "path": "docs/REPLAY_DATA_PROVENANCE_20260912.md",
+   "status": "CURRENT_SUPPORT"
+  },
+  {
+   "path": "docs/REPLAY_REPRODUCIBILITY.md",
+   "status": "CURRENT_AUTHORITY"
+  },
+  {
+   "path": "docs/REPOSITORY_CLEANUP_AUDIT.md",
+   "status": "HISTORICAL_BASELINE"
+  },
+  {
+   "path": "docs/RESEARCH_EVIDENCE_STATUS_20260902.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/RESEARCH_HANDOFF_20260903.md",
+   "status": "SUPERSEDED_GUIDANCE",
+   "replacement": "docs/RESEARCH_HANDOFF_20260906.md"
+  },
+  {
+   "path": "docs/RESEARCH_HANDOFF_20260906.md",
+   "status": "CURRENT_AUTHORITY"
+  },
+  {
+   "path": "docs/RESEARCH_SELECTION_GOVERNANCE.md",
+   "status": "CURRENT_AUTHORITY"
+  },
+  {
+   "path": "docs/RESEARCH_TASK_PLAYBOOK.md",
+   "status": "CURRENT_AUTHORITY"
+  },
+  {
+   "path": "docs/SERVER_VS_LOCAL_BACKTEST_20260913.md",
+   "status": "CURRENT_SUPPORT"
+  },
+  {
+   "path": "docs/SESSION_ACTIONS_AND_FINDINGS_20260912.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/SESSION_ACTIONS_AND_FINDINGS_20260913.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/SESSION_ACTIONS_AND_FINDINGS_20260914.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/SESSION_TREND_IDLE_20260816.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/SINGLE_POOL_FORCE_TREND_20260816.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/SOL_FINAL_CANDIDATE_20260815.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_20260813.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_20260815.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260903.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260903_ADDENDUM.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260903_CROSS_SECTIONAL_MOMENTUM.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260903_ETH_SUPPLY.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260903_FUNDING_RESPONSE.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260903_PORTFOLIO_RISK.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260913_ALLOCATOR_AND_LIMITS.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260913_E6_BTC_BAND.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260913_GRID_LOSS_REGIONS.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260913_INERT_CONFIG_KEYS.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260913_OOS_DISCRIMINATOR.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260913_RANGE_TREND_MINING.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260913_REGIME_INDICATOR_SURVEY.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260913_TREND_RISK_SIZING.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260914_ETH_SLOWVOL_GATE.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260914_RANGE_TREND_DISCRIMINATOR.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260914_REAL_FUNDING.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260914_REGIME_AND_FRONTIER.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_FINDINGS_20260914_TARGETS_AND_SIZING.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_OPERATING_PROTOCOL.md",
+   "status": "CURRENT_AUTHORITY"
+  },
+  {
+   "path": "docs/STRATEGY_RESEARCH_STATUS_20260906.md",
+   "status": "CURRENT_SUPPORT"
+  },
+  {
+   "path": "docs/SYSTEM_OVERVIEW.md",
+   "status": "SUPERSEDED_GUIDANCE",
+   "replacement": "docs/CURRENT_AUTHORITY.md"
+  },
+  {
+   "path": "docs/TREND_INTRADAY_CONFIRM_20260817.md",
+   "status": "HISTORICAL_EVIDENCE"
+  },
+  {
+   "path": "docs/sodex/docs_fees.md",
+   "status": "UNVERIFIED_EXTERNAL_REFERENCE"
+  },
+  {
+   "path": "docs/sodex/docs_perps_api.md",
+   "status": "UNVERIFIED_EXTERNAL_REFERENCE"
+  },
+  {
+   "path": "docs/sodex/docs_ratelimit.md",
+   "status": "UNVERIFIED_EXTERNAL_REFERENCE"
+  },
+  {
+   "path": "docs/sodex/docs_rest.md",
+   "status": "UNVERIFIED_EXTERNAL_REFERENCE"
+  },
+  {
+   "path": "docs/sodex/docs_sodex_liquidations.md",
+   "status": "UNVERIFIED_EXTERNAL_REFERENCE"
+  },
+  {
+   "path": "docs/sodex/docs_sodex_margin_tiers.md",
+   "status": "UNVERIFIED_EXTERNAL_REFERENCE"
+  },
+  {
+   "path": "docs/sodex/docs_sodex_margining.md",
+   "status": "UNVERIFIED_EXTERNAL_REFERENCE"
+  },
+  {
+   "path": "live_trading/README.md",
+   "status": "CURRENT_AUTHORITY"
+  },
+  {
+   "path": "repo_grid_fleet/grid-fleet-main/CHANGELOG.md",
+   "status": "UNVERIFIED_EXTERNAL_REFERENCE"
+  },
+  {
+   "path": "repo_grid_fleet/grid-fleet-main/CONTRIBUTING.md",
+   "status": "UNVERIFIED_EXTERNAL_REFERENCE"
+  },
+  {
+   "path": "repo_grid_fleet/grid-fleet-main/README.md",
+   "status": "UNVERIFIED_EXTERNAL_REFERENCE"
+  },
+  {
+   "path": "repo_grid_fleet/grid-fleet-main/SECURITY.md",
+   "status": "UNVERIFIED_EXTERNAL_REFERENCE"
+  },
+  {
+   "path": "repo_grid_fleet/grid-fleet-main/docs/API.md",
+   "status": "UNVERIFIED_EXTERNAL_REFERENCE"
+  },
+  {
+   "path": "repo_grid_fleet/grid-fleet-main/docs/OPEN_SOURCE.md",
+   "status": "UNVERIFIED_EXTERNAL_REFERENCE"
+  },
+  {
+   "path": "repo_grid_fleet/grid-fleet-main/docs/PITFALLS.md",
+   "status": "UNVERIFIED_EXTERNAL_REFERENCE"
+  },
+  {
+   "path": "repo_grid_fleet/grid-fleet-main/docs/SETUP.md",
+   "status": "UNVERIFIED_EXTERNAL_REFERENCE"
+  },
+  {
+   "path": "repo_grid_fleet/grid-fleet-main/docs/STRATEGY.md",
+   "status": "UNVERIFIED_EXTERNAL_REFERENCE"
+  },
+  {
+   "path": "scripts/README.md",
+   "status": "STATUS_INDEX"
+  },
+  {
+   "path": "weekend_grid_bot/README.md",
+   "status": "DORMANT",
+   "note": "The standalone weekend grid bot is the project's origin codebase and still runs, but nothing schedules or launches it. Ten of its modules (bot, run, dashboard, ledger, state, risk, notify, event_store, crypto, test_dry_run) are its own runtime and are not imported by the integrated engine. Four are load-bearing and must not be removed: config, grid, sodex_client and process_lock, which live_trading/ imports."
+  }
+ ]
+}

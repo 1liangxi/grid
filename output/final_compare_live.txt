@@ -1,0 +1,17 @@
+=== BTC (weekly framework) ===
+  oracle    : blind= +188.90% deployed=119 stop_rate= 0.0% years={2023: 38.35, 2024: 25.51, 2025: 42.07, 2026: 17.11}
+  causal B0 : blind=  +39.06% deployed= 75 stop_rate= 3.9% years={2023: 4.58, 2024: 16.96, 2025: 7.36, 2026: 5.9}
+  causal B0 : total= 188  deployed= 51  true_in_deployed= 22 (  43%)  true_total= 77  coverage=  29%  missed= 55
+  oracle weeks: 119, causal weeks: 75 (50s)
+
+=== SOL (3d framework) ===
+  oracle    : blind= +539.77% deployed=207 stop_rate= 0.6% years={2023: 80.28, 2024: 63.76, 2025: 57.74, 2026: 37.39}
+  causal ML : blind=  +12.14% deployed= 78 stop_rate=11.5% years={2023: 11.63, 2024: -12.4, 2025: 5.94, 2026: 8.25}
+  causal ML : total= 439  deployed= 78  true_in_deployed= 37 (  47%)  true_total=169  coverage=  22%  missed=132
+
+=== ETH (3d framework) ===
+  oracle    : blind= +177.91% deployed=198 stop_rate= 0.0% years={2023: 35.45, 2024: 28.72, 2025: 31.17, 2026: 21.51}
+  cross+stable: blind=  +12.48% deployed=109 stop_rate= 9.4% years={2023: 2.85, 2024: 17.08, 2025: -6.99, 2026: 0.43}
+  cross+stable: total= 439  deployed= 64  true_in_deployed= 23 (  36%)  true_total=148  coverage=  16%  missed=125
+
+done in 63s

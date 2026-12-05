@@ -1,0 +1,25 @@
+[     0s] start BNBUSDT 1m backfill (2020-01-01 -> now)
+[   118s] BNBUSDT resume: batch=50 rows=50000 now=2024-07-15
+[   241s] BNBUSDT resume: batch=100 rows=100000 now=2024-08-18
+[   387s] BNBUSDT resume: batch=150 rows=150000 now=2024-09-22
+[   538s] BNBUSDT resume: batch=200 rows=200000 now=2024-10-27
+[   682s] BNBUSDT resume: batch=250 rows=250000 now=2024-11-30
+[   925s] BNBUSDT resume: batch=300 rows=300000 now=2025-01-04
+[  1080s] BNBUSDT resume: batch=350 rows=350000 now=2025-02-08
+[  1216s] BNBUSDT resume: batch=400 rows=400000 now=2025-03-15
+[  1352s] BNBUSDT resume: batch=450 rows=450000 now=2025-04-18
+[  1490s] BNBUSDT resume: batch=500 rows=500000 now=2025-05-23
+[  1665s] BNBUSDT resume: batch=550 rows=550000 now=2025-06-27
+[  1815s] BNBUSDT resume: batch=600 rows=600000 now=2025-07-31
+[  1974s] BNBUSDT resume: batch=650 rows=650000 now=2025-09-04
+[  2157s] BNBUSDT resume: batch=700 rows=700000 now=2025-10-09
+[  2253s] BNBUSDT resume: batch=750 rows=750000 now=2025-11-13
+[  2361s] BNBUSDT resume: batch=800 rows=800000 now=2025-12-17
+[  2500s] BNBUSDT resume: batch=850 rows=850000 now=2026-01-21
+[  2643s] BNBUSDT resume: batch=900 rows=900000 now=2026-02-25
+[  2780s] BNBUSDT resume: batch=950 rows=950000 now=2026-04-01
+[  2903s] BNBUSDT resume: batch=1000 rows=1000000 now=2026-05-05
+[  3046s] BNBUSDT resume: batch=1050 rows=1050000 now=2026-06-09
+[  3277s] BNBUSDT resume: batch=1100 rows=1100000 now=2026-07-14
+[  3413s] BNBUSDT 1m resume: fetched 1145273 rows in 1146 batches
+done in 3413s

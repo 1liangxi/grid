@@ -1,0 +1,14 @@
+loading BTCUSDT 1m ...
+  BTCUSDT: weeks=344 oracle=71 B0=75 (40s)
+    oracle: full=+43.31% blind=+37.49% | B0: full=+23.02% blind=+39.06%
+loading ETHUSDT 1m ...
+  ETHUSDT: weeks=344 oracle=30 B0=48 (85s)
+    oracle: full=+13.78% blind=+9.13% | B0: full=-23.46% blind=-13.55%
+loading SOLUSDT 1m ...
+  SOLUSDT: weeks=307 oracle=5 B0=22 (158s)
+    oracle: full=+5.79% blind=+5.79% | B0: full=-6.06% blind=-2.58%
+
+=== summary ===
+  BTCUSDT: oracle blind=+37.49%  B0 blind=+39.06%  gap=-1.57pp
+  ETHUSDT: oracle blind=+9.13%  B0 blind=-13.55%  gap=+22.68pp
+  SOLUSDT: oracle blind=+5.79%  B0 blind=-2.58%  gap=+8.38pp

@@ -1,0 +1,12 @@
+=== 3-day calm on blind 2023-2026 only ===
+  BTCUSDT: calm n=128/439 cum=   +73.49% avg=+0.432%
+  ETHUSDT: calm n=123/439 cum=  +127.03% avg=+0.670%
+  SOLUSDT: calm n=131/439 cum=  +315.40% avg=+1.097%
+
+=== BTC weekly oracle (ex-post actual range bands) ===
+  rng��[0.02,0.06] ER<0.45: n= 51 full=  +50.13% blind23-26=  +38.41% avg/week=+0.802%
+  rng��[0.02,0.08] ER<0.5: n= 97 full= +133.69% blind23-26=  +91.88% avg/week=+0.882%
+  rng��[0.03,0.06] ER<0.45: n= 50 full=  +50.87% blind23-26=  +39.08% avg/week=+0.828%
+  rng��[0.02,0.1] ER<0.6: n=149 full= +273.23% blind23-26= +142.73% avg/week=+0.895%
+
+done

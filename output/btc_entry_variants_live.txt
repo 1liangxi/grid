@@ -1,0 +1,17 @@
+loading BTC 1m + weekly table ...
+weeks: 344 (71s)
+
+=== full-sample & blind per candidate ===
+  C45   : full= +23.02% blind= +39.06% deployed= 75 years={2023: 4.58, 2024: 16.96, 2025: 7.36, 2026: 5.9}
+  WIDE  : full=  -6.58% blind=  -0.14% deployed=130 years={2023: -6.56, 2024: -5.51, 2025: 6.92, 2026: 5.79}
+  ENTRY : full=  -1.89% blind=  -0.65% deployed=149 years={2023: -5.24, 2024: -6.3, 2025: 1.2, 2026: 10.56}
+  ENTRY2: full=  +6.18% blind= +11.32% deployed=145 years={2023: -3.12, 2024: 1.76, 2025: 3.98, 2026: 8.59}
+  UNION : full=  -1.89% blind=  -0.65% deployed=149 years={2023: -5.24, 2024: -6.3, 2025: 1.2, 2026: 10.56}
+
+=== walk-forward (select best on prior 3y, blind) ===
+  test 2023: chose ENTRY (train -1.25%) -> blind -5.24%
+  test 2024: chose C45 (train +6.04%) -> blind +16.96%
+  test 2025: chose C45 (train +33.70%) -> blind +7.36%
+  test 2026: chose C45 (train +31.32%) -> blind +5.90%
+
+walk-forward compound: +26.01%

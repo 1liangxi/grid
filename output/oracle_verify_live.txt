@@ -1,0 +1,20 @@
+
+=== BTCUSDT (3-day sessions, n=717) ===
+  all sessions              : n= 717 cum=   -53.58% avg=-0.095% win=64%
+  calm(rel median)          : n= 213 cum=  +172.74% avg=+0.473% win=91%
+  calm(abs rng<=8% ER<0.5)  : n= 222 cum=  +280.21% avg=+0.605% win=94%
+  calm(abs rng<=6% ER<0.45) : n= 139 cum=  +106.29% avg=+0.523% win=95%
+
+=== ETHUSDT (3-day sessions, n=717) ===
+  all sessions              : n= 717 cum=   -68.74% avg=-0.143% win=60%
+  calm(rel median)          : n= 198 cum=  +345.97% avg=+0.760% win=94%
+  calm(abs rng<=8% ER<0.5)  : n= 144 cum=  +198.45% avg=+0.763% win=96%
+  calm(abs rng<=6% ER<0.45) : n=  62 cum=   +49.04% avg=+0.647% win=98%
+
+=== SOLUSDT (3-day sessions, n=717) ===
+  all sessions              : n= 717 cum=   -91.83% avg=-0.315% win=51%
+  calm(rel median)          : n= 217 cum= +1631.55% avg=+1.331% win=87%
+  calm(abs rng<=8% ER<0.5)  : n=  78 cum=  +114.02% avg=+0.982% win=94%
+  calm(abs rng<=6% ER<0.45) : n=  28 cum=   +22.09% avg=+0.716% win=96%
+
+done in 0s

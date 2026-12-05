@@ -1,0 +1,2 @@
+ETHUSDT perp 1m: fetched 844051 new klines
+{'market': 'perp', 'symbol': 'ETHUSDT', 'timeframe': '1m', 'first_ts_utc': 1735689600000, 'last_ts_utc': 1786332600000, 'rows': 844051, 'updated_at': '2026-08-10T12:03:03+08:00'}

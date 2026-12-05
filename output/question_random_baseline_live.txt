@@ -1,0 +1,19 @@
+building BTC weekly table ...
+
+BTC B0 weekly: blind_periods=188 deployed= 51 actual= +39.06%
+  random same-count: mean=  -3.50% 5th= -23.16% 95th= +18.75% | actual percentile=99.7%
+  deploy-all blind:  -15.58%
+
+building ETH table ... (45s)
+
+ETH cross+stable 3d: blind_periods=439 deployed= 57 actual=  +3.19%
+  random same-count: mean=  -8.23% 5th= -25.12% 95th=  +9.64% | actual percentile=86.0%
+  deploy-all blind:  -50.84%
+
+building SOL ML table ... (56s)
+
+SOL ML 3d: blind_periods=439 deployed= 78 actual= +12.14%
+  random same-count: mean= -16.79% 5th= -39.86% 95th= +10.41% | actual percentile=95.7%
+  deploy-all blind:  -67.58%
+
+done in 62s
